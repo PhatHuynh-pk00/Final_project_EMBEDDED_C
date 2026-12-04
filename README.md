@@ -196,4 +196,4 @@ Các hướng cải tiến và phát triển trong tương lai bao gồm:
 
 ## 12. Tác giả
 
-Tác giả: Huỳnh Đức Phát, Vũ Thành Đạt, Hoàng Anh
+Tác giả: Nhóm 403 forbidden 
